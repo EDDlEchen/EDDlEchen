@@ -2,7 +2,7 @@
 
 **Applied Mathematics · Computer Science Minor · Purdue University**
 
-I began studying mathematics at Syracuse University and now study applied mathematics at Purdue. My interests include information retrieval and the design of algorithms for working with data.
+I studied computer engineering at Syracuse University before transferring to Purdue University, where I study applied mathematics and minor in computer science. My interests include information retrieval and the design of algorithms for working with data.
 
 ## AI engineering internship
 
